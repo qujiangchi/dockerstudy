@@ -1,0 +1,18 @@
+# Docker
+*.log
+*.swp
+.DS_Store
+.docker/
+docker-compose.override.yml
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# MySQL
+mysql-data/
+
+# Logs
+logs/
+*.log

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个Docker应用</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        .docker-logo {
+            width: 150px;
+            height: 150px;
+            margin: 20px auto;
+            background-color: #2496ED;
+            border-radius: 50%;
+            position: relative;
+        }
+        .docker-logo::before {
+            content: "Docker";
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="docker-logo"></div>
+        <h1>Hello Docker!</h1>
+        <p>这是我的第一个自定义Docker镜像。</p>
+        <p>基于Nginx构建，包含自定义HTML页面。</p>
+        <p>容器化技术真的很强大！</p>
+    </div>
+</body>
+</html>

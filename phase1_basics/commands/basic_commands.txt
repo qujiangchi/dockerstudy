@@ -1,0 +1,80 @@
+=== 搜索镜像 ===
+
+=== 拉取镜像 ===
+Using default tag: latest
+latest: Pulling from library/nginx
+Digest: sha256:0d17b565c37bcbd895e9d92315a05c1c3c9a29f762b011a10c54a66cd53c9b31
+Status: Downloaded newer image for nginx:latest
+docker.io/library/nginx:latest
+Using default tag: latest
+latest: Pulling from library/ubuntu
+7b1a6ab2e44d: Pulling fs layer
+7b1a6ab2e44d: Download complete
+7b1a6ab2e44d: Pull complete
+Digest: sha256:626ffe58f6e7566e00254b638eb7e0f3b11d4da9675088f4781a50ae288f3322
+Status: Downloaded newer image for ubuntu:latest
+docker.io/library/ubuntu:latest
+Using default tag: latest
+latest: Pulling from library/alpine
+59bf1c3509f3: Pulling fs layer
+59bf1c3509f3: Download complete
+59bf1c3509f3: Pull complete
+Digest: sha256:21a3deaa0d32a8057914f36584b5288d2e5ecc984380bc0118285c70fa8c9300
+Status: Downloaded newer image for alpine:latest
+docker.io/library/alpine:latest
+
+=== 查看本地镜像 ===
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:latest   21a3deaa0d32       9.05MB         2.82MB        
+my-nginx:v1     aa0c3f58aff3        213MB         56.7MB   U    
+nginx:latest    0d17b565c37b        213MB         56.7MB        
+postgres:15     a7711af921c3        633MB          164MB        
+ubuntu:latest   626ffe58f6e7        110MB         28.6MB        
+
+=== 运行容器 ===
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                     NAMES
+db4089b0388b   09a34a35c333   "/docker-entrypoint.…"   35 seconds ago   Up 34 seconds   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   my-nginx-test
+
+=== 测试访问nginx ===
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个Docker应用</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 50px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+
+=== 查看容器日志 ===
+
+=== 进入容器内部操作 ===
+Error response from daemon: container 61600d0df3fefdbbfb2f71aa81bcd7dfa67e66923577f4b945b0396d0a713297 is not running
+
+=== 停止和删除容器 ===
+nginx-test
+nginx-test
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                     NAMES
+db4089b0388b   09a34a35c333   "/docker-entrypoint.…"   35 seconds ago   Up 35 seconds   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   my-nginx-test
+
+=== 最终状态 ===
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS          PORTS                                     NAMES
+db4089b0388b   09a34a35c333   "/docker-entrypoint.…"   36 seconds ago   Up 35 seconds   0.0.0.0:8080->80/tcp, [::]:8080->80/tcp   my-nginx-test
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:latest   21a3deaa0d32       9.05MB         2.82MB        
+my-nginx:v1     aa0c3f58aff3        213MB         56.7MB   U    
+nginx:latest    0d17b565c37b        213MB         56.7MB        
+postgres:15     a7711af921c3        633MB          164MB        
+ubuntu:latest   626ffe58f6e7        110MB         28.6MB        
+\n=== 基础命令练习完成 ===
